@@ -1,7 +1,10 @@
 items = []
 amounts = []
 
-for n in range(3):
+# Ask how many expenses to log
+how_many = int(input("How many expenses? "))
+
+for number in range(how_many):
     item = input("What did you buy? ")
     amount = float(input("How much did it cost? $"))
     items.append(item)
